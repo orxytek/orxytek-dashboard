@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{ --bg: #ffffff; --fg: #1b1b1b; }
+body{ @apply bg-white text-orx-dark; }
+
+/* Nice scroll */
+*{ scrollbar-width: thin; scrollbar-color: #ddd transparent; }
+*::-webkit-scrollbar{ width:8px;height:8px; }
+*::-webkit-scrollbar-thumb{ background:#ddd; border-radius:8px; }
